@@ -2,10 +2,6 @@
 
 An interactive **Power BI** dashboard that analyses the performance of digital marketing campaigns across channels, campaign types, customer segments and companies. It helps answer: *Which campaigns and channels give the best ROI? How do clicks trend over time? Which segments engage and convert best?*
 
-![Dashboard Preview](images/dashboard_preview.png)
-<!-- Add a screenshot of your dashboard at images/dashboard_preview.png -->
-
----
 
 ## Objectives
 
