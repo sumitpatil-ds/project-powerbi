@@ -109,10 +109,10 @@ _Fill these in from your own dashboard, for example:_
 
 ## Author
 
-**Sudarshan Patil**  
-Aspiring Data Analyst | B.Tech CSE, DBATU  
-📧 sudarshanp327@gmail.com  
-🔗 LinkedIn: _add link_ | GitHub: _add link_
+**Sumit Patil**  
+Data Analyst | Aspring Data Science| B.Tech CSE, DBATU  
+📧 sumitpatil3416@gmail.com
+🔗 LinkedIn:www.linkedin.com/in/sumit-patil-ds | GitHub:ttps://github.com/sumitpatil-ds)
 
 ---
 
