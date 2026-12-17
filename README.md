@@ -112,8 +112,7 @@ _Fill these in from your own dashboard, for example:_
 **Sumit Patil**  
 Data Analyst | Aspring Data Science| B.Tech CSE, DBATU  
 📧 sumitpatil3416@gmail.com
-🔗 LinkedIn:www.linkedin.com/in/sumit-patil-ds | GitHub:ttps://github.com/sumitpatil-ds)
-
+🔗 LinkedIn:www.linkedin.com/in/sumit-patil-ds | GitHub: https://github.com/sumitpatil-ds
 ---
 
 ⭐ If you found this project useful, consider giving the repo a star!
